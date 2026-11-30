@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T02:54:34.049603+00:00",
+  "updated_at": "2026-11-30T13:20:00.463043+00:00",
   "tasks": [
     {
       "date": "2026-10-11",
@@ -77,6 +77,17 @@
       "status": "Done"
     },
     {
+      "date": "2026-11-30",
+      "title": "Plan the backlog for `December 2026`",
+      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/232",
+      "slots": [
+        "Morning",
+        "Post evening tea",
+        "Post lunch"
+      ],
+      "status": "Todo"
+    },
+    {
       "date": "2026-10-11",
       "title": "Physics | Read `Waves` and solve all the PYQs till 2025",
       "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/210",
@@ -93,17 +104,6 @@
         "Post lunch"
       ],
       "status": "Done"
-    },
-    {
-      "date": "2026-11-29",
-      "title": "Physics | Read `Electrostatics and Magnetostatics` and solve all the PYQs till 2025",
-      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/214",
-      "slots": [
-        "Late night",
-        "Post evening tea",
-        "Post lunch"
-      ],
-      "status": "In Progress"
     },
     {
       "date": "2026-11-07",
@@ -657,18 +657,18 @@
       "status": "Done"
     },
     {
-      "date": "2026-11-29",
-      "title": "Plan the backlog for `November 2026`",
-      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/217",
+      "date": "2026-11-30",
+      "title": "Physics | Read `Electrostatics and Magnetostatics` and solve all the PYQs till 2025",
+      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/214",
       "slots": [],
       "status": "In Progress"
     },
     {
       "date": "2026-11-30",
-      "title": "Plan the backlog for `December 2026`",
-      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/232",
+      "title": "Plan the backlog for `November 2026`",
+      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/217",
       "slots": [],
-      "status": "Todo"
+      "status": "In Progress"
     }
   ]
 }
