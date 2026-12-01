@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T13:20:00.463043+00:00",
+  "updated_at": "2026-12-01T04:07:57.131885+00:00",
   "tasks": [
     {
       "date": "2026-10-11",
@@ -77,13 +77,11 @@
       "status": "Done"
     },
     {
-      "date": "2026-11-30",
-      "title": "Plan the backlog for `December 2026`",
-      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/232",
+      "date": "2026-12-01",
+      "title": "Consolidate | `Money and Banking: Part-I` | Vivek Singh",
+      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/238",
       "slots": [
-        "Morning",
-        "Post evening tea",
-        "Post lunch"
+        "Morning"
       ],
       "status": "Todo"
     },
@@ -104,6 +102,16 @@
         "Post lunch"
       ],
       "status": "Done"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Physics | Read `Electrostatics and Magnetostatics` and solve all the PYQs till 2025",
+      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/214",
+      "slots": [
+        "Post lunch",
+        "Late night"
+      ],
+      "status": "In Progress"
     },
     {
       "date": "2026-11-07",
@@ -152,6 +160,24 @@
       "status": "Done"
     },
     {
+      "date": "2026-12-01",
+      "title": "Consolidate | `Theme-3 Separation of Powers between different organs, dispute redressal  mechanisms and institutions`",
+      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/246",
+      "slots": [
+        "Post evening tea"
+      ],
+      "status": "Todo"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Daily Newspaper reading | The IE",
+      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/131",
+      "slots": [
+        "Late night"
+      ],
+      "status": "In Progress"
+    },
+    {
       "date": "2026-10-07",
       "title": "Physics | Read `Molecular Physics` + solve all the PYQs till 2025 | Part-2",
       "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/201",
@@ -159,15 +185,6 @@
         "Late night"
       ],
       "status": "Done"
-    },
-    {
-      "date": "2026-11-30",
-      "title": "Daily Newspaper reading | The IE",
-      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/131",
-      "slots": [
-        "Post dinner"
-      ],
-      "status": "In Progress"
     },
     {
       "date": "2026-10-27",
@@ -658,15 +675,15 @@
     },
     {
       "date": "2026-11-30",
-      "title": "Physics | Read `Electrostatics and Magnetostatics` and solve all the PYQs till 2025",
-      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/214",
-      "slots": [],
-      "status": "In Progress"
-    },
-    {
-      "date": "2026-11-30",
       "title": "Plan the backlog for `November 2026`",
       "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/217",
+      "slots": [],
+      "status": "Done"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Plan the backlog for `December 2026`",
+      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/232",
       "slots": [],
       "status": "In Progress"
     }
