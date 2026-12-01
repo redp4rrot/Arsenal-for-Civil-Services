@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T04:07:57.131885+00:00",
+  "updated_at": "2026-12-01T22:43:38.594333+00:00",
   "tasks": [
     {
       "date": "2026-10-11",
@@ -41,6 +41,16 @@
       "status": "Done"
     },
     {
+      "date": "2026-12-02",
+      "title": "Physics | Read `Electrostatics and Magnetostatics` and solve all the PYQs till 2025",
+      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/214",
+      "slots": [
+        "Morning",
+        "Post lunch"
+      ],
+      "status": "In Progress"
+    },
+    {
       "date": "2026-11-28",
       "title": "Consolidate | `Part-IV | DPSPs@A36-51, FDs@51A`",
       "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/224",
@@ -77,15 +87,6 @@
       "status": "Done"
     },
     {
-      "date": "2026-12-01",
-      "title": "Consolidate | `Money and Banking: Part-I` | Vivek Singh",
-      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/238",
-      "slots": [
-        "Morning"
-      ],
-      "status": "Todo"
-    },
-    {
       "date": "2026-10-11",
       "title": "Physics | Read `Waves` and solve all the PYQs till 2025",
       "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/210",
@@ -102,16 +103,6 @@
         "Post lunch"
       ],
       "status": "Done"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "Physics | Read `Electrostatics and Magnetostatics` and solve all the PYQs till 2025",
-      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/214",
-      "slots": [
-        "Post lunch",
-        "Late night"
-      ],
-      "status": "In Progress"
     },
     {
       "date": "2026-11-07",
@@ -160,22 +151,22 @@
       "status": "Done"
     },
     {
-      "date": "2026-12-01",
-      "title": "Consolidate | `Theme-3 Separation of Powers between different organs, dispute redressal  mechanisms and institutions`",
-      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/246",
+      "date": "2026-12-02",
+      "title": "Consolidate | `Money and Banking: Part-I` | Vivek Singh",
+      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/238",
       "slots": [
         "Post evening tea"
       ],
-      "status": "Todo"
+      "status": "In Progress"
     },
     {
-      "date": "2026-12-01",
+      "date": "2026-11-29",
       "title": "Daily Newspaper reading | The IE",
       "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/131",
       "slots": [
         "Late night"
       ],
-      "status": "In Progress"
+      "status": "On Hold"
     },
     {
       "date": "2026-10-07",
@@ -185,6 +176,15 @@
         "Late night"
       ],
       "status": "Done"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Nuance Brief | June 2026 + IE explained page@today",
+      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/251",
+      "slots": [
+        "Late night"
+      ],
+      "status": "Todo"
     },
     {
       "date": "2026-10-27",
@@ -199,6 +199,15 @@
       "date": "2026-10-15",
       "title": "Plan GS (integrated)",
       "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/215",
+      "slots": [
+        "Post dinner"
+      ],
+      "status": "In Progress"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Consolidate | `Theme-3 Separation of Powers between different organs, dispute redressal  mechanisms and institutions`",
+      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/246",
       "slots": [
         "Post dinner"
       ],
@@ -479,7 +488,7 @@
     },
     {
       "date": "2026-07-12",
-      "title": "Monthly Current affairs magazine for Jan 2026",
+      "title": "Vision Monthly Current affairs magazine for Jan 2026",
       "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/129",
       "slots": [],
       "status": "Done"
@@ -681,7 +690,7 @@
       "status": "Done"
     },
     {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "title": "Plan the backlog for `December 2026`",
       "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/232",
       "slots": [],
