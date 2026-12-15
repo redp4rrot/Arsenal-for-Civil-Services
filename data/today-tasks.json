@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T14:31:05.780731+00:00",
+  "updated_at": "2026-12-15T11:44:04.316604+00:00",
   "tasks": [
     {
       "date": "2026-10-11",
@@ -77,11 +77,21 @@
       "status": "Done"
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "title": "Consolidate | `President and Governor`",
       "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/250",
       "slots": [
         "Morning"
+      ],
+      "status": "In Progress"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Prelims Test Series | `FPIAS` | `20th Dec 2026 - 9th May 2027`",
+      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/252",
+      "slots": [
+        "Morning",
+        "Post evening tea"
       ],
       "status": "In Progress"
     },
@@ -102,15 +112,6 @@
         "Post lunch"
       ],
       "status": "Done"
-    },
-    {
-      "date": "2026-12-13",
-      "title": "Physics | Read `Electrostatics and Magnetostatics` and solve all the PYQs till 2025",
-      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/214",
-      "slots": [
-        "Post lunch"
-      ],
-      "status": "In Progress"
     },
     {
       "date": "2026-11-07",
@@ -159,15 +160,6 @@
       "status": "Done"
     },
     {
-      "date": "2026-12-14",
-      "title": "Consolidate | `Money and Banking: Part-I` | Vivek Singh",
-      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/238",
-      "slots": [
-        "Post evening tea"
-      ],
-      "status": "In Progress"
-    },
-    {
       "date": "2026-11-29",
       "title": "Daily Newspaper reading | The IE",
       "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/131",
@@ -184,6 +176,15 @@
         "Late night"
       ],
       "status": "Done"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Physics | Read `Electrostatics and Magnetostatics` and solve all the PYQs till 2025",
+      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/214",
+      "slots": [
+        "Late night"
+      ],
+      "status": "In Progress"
     },
     {
       "date": "2026-10-27",
@@ -213,7 +214,7 @@
       "status": "Done"
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "title": "Nuance Brief | June 2026 + IE explained page@today",
       "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/251",
       "slots": [
@@ -698,9 +699,16 @@
       "status": "Done"
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "title": "Plan the backlog for `December 2026`",
       "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/232",
+      "slots": [],
+      "status": "In Progress"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Consolidate | `Money and Banking: Part-I` | Vivek Singh",
+      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/238",
       "slots": [],
       "status": "In Progress"
     }
