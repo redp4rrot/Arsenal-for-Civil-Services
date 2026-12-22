@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T00:20:33.673663+00:00",
+  "updated_at": "2026-12-22T06:58:07.532011+00:00",
   "tasks": [
     {
       "date": "2026-10-11",
@@ -77,6 +77,15 @@
       "status": "Done"
     },
     {
+      "date": "2026-12-22",
+      "title": "PMF IAS Book | Read & Revise `Chapter 30` | Protected Area Network in India",
+      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/256",
+      "slots": [
+        "Morning"
+      ],
+      "status": "In Progress"
+    },
+    {
       "date": "2026-10-11",
       "title": "Physics | Read `Waves` and solve all the PYQs till 2025",
       "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/210",
@@ -122,6 +131,15 @@
       "status": "On Hold"
     },
     {
+      "date": "2026-12-22",
+      "title": "PMF Book | Read & Revise `Chapter 3` | Painting",
+      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/261",
+      "slots": [
+        "Post lunch"
+      ],
+      "status": "In Progress"
+    },
+    {
       "date": "2026-09-29",
       "title": "MIH | Solve all the Mains `PYQs till 2025`",
       "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/189",
@@ -160,12 +178,12 @@
     },
     {
       "date": "2026-12-22",
-      "title": "Daily Newspaper reading | The IE",
-      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/131",
+      "title": "PMF IAS Book | Read & Revise `Chapter 29` | Major Species",
+      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/257",
       "slots": [
-        "Late night"
+        "Post evening tea"
       ],
-      "status": "In Progress"
+      "status": "Todo"
     },
     {
       "date": "2026-10-07",
@@ -502,6 +520,13 @@
       "status": "Done"
     },
     {
+      "date": "2026-12-22",
+      "title": "Daily Newspaper reading | The IE",
+      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/131",
+      "slots": [],
+      "status": "In Progress"
+    },
+    {
       "date": "2026-06-29",
       "title": "Physics | Read `Classical Mechanics` + solve all the `PYQs till 2025`",
       "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/136",
@@ -712,20 +737,6 @@
       "status": "In Progress"
     },
     {
-      "date": "2026-12-22",
-      "title": "PMF IAS Book | Read & Revise `Chapter 30` | Protected Area Network in India",
-      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/256",
-      "slots": [],
-      "status": "In Progress"
-    },
-    {
-      "date": "2026-12-22",
-      "title": "PMF IAS Book | Read & Revise `Chapter 29` | Major Species",
-      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/257",
-      "slots": [],
-      "status": "Todo"
-    },
-    {
       "date": "2026-12-23",
       "title": "Prelims Test Series 2027 | `Environment I`",
       "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/258",
@@ -738,13 +749,6 @@
       "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/259",
       "slots": [],
       "status": "Todo"
-    },
-    {
-      "date": "2026-12-22",
-      "title": "PMF Book | Read & Revise `Chapter 3` | Painting",
-      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/261",
-      "slots": [],
-      "status": "In Progress"
     }
   ]
 }
