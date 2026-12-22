@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T17:49:16.440256+00:00",
+  "updated_at": "2026-12-22T00:20:33.673663+00:00",
   "tasks": [
     {
       "date": "2026-10-11",
@@ -177,7 +177,7 @@
       "status": "Done"
     },
     {
-      "date": "2026-12-21",
+      "date": "2026-12-13",
       "title": "Physics | Read `Electrostatics and Magnetostatics` and solve all the PYQs till 2025",
       "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/214",
       "slots": [
@@ -614,7 +614,7 @@
       "status": "Done"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-18",
       "title": "Attend `19` classes of `Art and Culture by NR`",
       "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/174",
       "slots": [],
@@ -698,16 +698,9 @@
       "status": "Done"
     },
     {
-      "date": "2026-12-13",
+      "date": "2026-12-22",
       "title": "Plan the backlog for `December 2026`",
       "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/232",
-      "slots": [],
-      "status": "In Progress"
-    },
-    {
-      "date": "2026-12-22",
-      "title": "Environment I: Ecology, Biodiversity, Conservation",
-      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/253",
       "slots": [],
       "status": "In Progress"
     },
