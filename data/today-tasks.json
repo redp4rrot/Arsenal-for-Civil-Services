@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T15:06:46.050759+00:00",
+  "updated_at": "2026-12-23T20:44:37.783026+00:00",
   "tasks": [
     {
       "date": "2026-10-11",
@@ -77,9 +77,9 @@
       "status": "Done"
     },
     {
-      "date": "2026-12-23",
-      "title": "PMF IAS Book | Read & Revise `Chapter 30` | Protected Area Network in India",
-      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/256",
+      "date": "2026-12-24",
+      "title": "PMF IAS Book | Read & Revise `chapter 1-10` | Ecology, Biodiversity, Conservation",
+      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/255",
       "slots": [
         "Morning"
       ],
@@ -131,15 +131,6 @@
       "status": "On Hold"
     },
     {
-      "date": "2026-12-23",
-      "title": "PMF Book | Read & Revise `Chapter 3` | Painting",
-      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/261",
-      "slots": [
-        "Post lunch"
-      ],
-      "status": "In Progress"
-    },
-    {
       "date": "2026-09-29",
       "title": "MIH | Solve all the Mains `PYQs till 2025`",
       "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/189",
@@ -175,15 +166,6 @@
         "Post evening tea"
       ],
       "status": "Done"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "PMF IAS Book | Read & Revise `Chapter 29` | Major Species",
-      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/257",
-      "slots": [
-        "Post evening tea"
-      ],
-      "status": "Todo"
     },
     {
       "date": "2026-10-07",
@@ -229,15 +211,6 @@
         "Post dinner"
       ],
       "status": "Done"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "Nuance Brief | June 2026",
-      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/251",
-      "slots": [
-        "Post dinner"
-      ],
-      "status": "In Progress"
     },
     {
       "date": "2026-06-20",
@@ -520,7 +493,7 @@
       "status": "Done"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "title": "Daily Newspaper reading | The IE",
       "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/131",
       "slots": [],
@@ -639,7 +612,7 @@
       "status": "Done"
     },
     {
-      "date": "2026-12-18",
+      "date": "2026-12-24",
       "title": "Attend `19` classes of `Art and Culture by NR`",
       "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/174",
       "slots": [],
@@ -723,32 +696,53 @@
       "status": "Done"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "title": "Plan the backlog for `December 2026`",
       "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/232",
       "slots": [],
       "status": "In Progress"
     },
     {
-      "date": "2026-12-23",
-      "title": "PMF IAS Book | Read & Revise `chapter 1-10` | Ecology, Biodiversity, Conservation",
-      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/255",
+      "date": "2026-12-20",
+      "title": "Nuance Brief | June 2026",
+      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/251",
+      "slots": [],
+      "status": "On Hold"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "PMF IAS Book | Read & Revise `Chapter 30` | Protected Area Network in India",
+      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/256",
       "slots": [],
       "status": "In Progress"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
+      "title": "PMF IAS Book | Read & Revise `Chapter 29` | Major Species",
+      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/257",
+      "slots": [],
+      "status": "Todo"
+    },
+    {
+      "date": "2026-12-31",
       "title": "Prelims Test Series 2027 | `Environment I`",
       "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/258",
       "slots": [],
       "status": "Todo"
     },
     {
-      "date": "2026-12-27",
+      "date": "2027-01-03",
       "title": "Prelims Test Series 2027 | `Art and Culture I`",
       "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/259",
       "slots": [],
       "status": "Todo"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "PMF Book | Read & Revise `Chapter 3` | Painting",
+      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/261",
+      "slots": [],
+      "status": "In Progress"
     }
   ]
 }
