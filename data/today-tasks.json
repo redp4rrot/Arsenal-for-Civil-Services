@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T06:45:59.035133+00:00",
+  "updated_at": "2026-12-26T14:03:10.328291+00:00",
   "tasks": [
     {
       "date": "2026-10-11",
@@ -187,12 +187,12 @@
     },
     {
       "date": "2026-12-26",
-      "title": "PMF Book | Read & Revise `Chapter 3` | Painting",
-      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/261",
+      "title": "Prelims Test Series 2027 | `Environment I`",
+      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/258",
       "slots": [
         "Post evening tea"
       ],
-      "status": "In Progress"
+      "status": "Done"
     },
     {
       "date": "2026-10-07",
@@ -737,18 +737,18 @@
       "status": "On Hold"
     },
     {
-      "date": "2026-12-26",
-      "title": "Prelims Test Series 2027 | `Environment I`",
-      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/258",
-      "slots": [],
-      "status": "Todo"
-    },
-    {
       "date": "2027-01-03",
       "title": "Prelims Test Series 2027 | `Art and Culture I`",
       "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/259",
       "slots": [],
       "status": "Todo"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "PMF Book | Read & Revise `Chapter 3` | Painting",
+      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/261",
+      "slots": [],
+      "status": "In Progress"
     }
   ]
 }
