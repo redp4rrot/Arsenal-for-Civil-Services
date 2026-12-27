@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T01:56:56.333964+00:00",
+  "updated_at": "2026-12-27T08:38:19.762973+00:00",
   "tasks": [
     {
       "date": "2026-10-11",
@@ -113,7 +113,7 @@
       "status": "Done"
     },
     {
-      "date": "2026-12-15",
+      "date": "2027-01-04",
       "title": "Consolidate | `Money and Banking: Part-I` | Vivek Singh",
       "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/238",
       "slots": [
@@ -122,18 +122,9 @@
       "status": "On Hold"
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-27",
       "title": "Consolidate | `President and Governor`",
       "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/250",
-      "slots": [
-        "Post lunch"
-      ],
-      "status": "On Hold"
-    },
-    {
-      "date": "2026-12-25",
-      "title": "PMF IAS Book | Read & Revise `Chapter 30` | Protected Area Network in India",
-      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/256",
       "slots": [
         "Post lunch"
       ],
@@ -141,8 +132,8 @@
     },
     {
       "date": "2026-12-25",
-      "title": "Mapping Module",
-      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/271",
+      "title": "PMF IAS Book | Read & Revise `Chapter 30` | Protected Area Network in India",
+      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/256",
       "slots": [
         "Post lunch"
       ],
@@ -186,7 +177,7 @@
       "status": "Done"
     },
     {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "title": "Prelims Test Series 2027 | `Environment I`",
       "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/258",
       "slots": [
@@ -204,15 +195,6 @@
       "status": "Done"
     },
     {
-      "date": "2026-12-26",
-      "title": "Physics | Read `Electrostatics and Magnetostatics` and solve all the PYQs till 2025",
-      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/214",
-      "slots": [
-        "Late night"
-      ],
-      "status": "In Progress"
-    },
-    {
       "date": "2026-10-27",
       "title": "Attend `21` classes of `Social Issues/Society`",
       "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/193",
@@ -220,6 +202,15 @@
         "Post dinner"
       ],
       "status": "Done"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Physics | Read `Electrostatics and Magnetostatics` and solve all the PYQs till 2025",
+      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/214",
+      "slots": [
+        "Post dinner"
+      ],
+      "status": "In Progress"
     },
     {
       "date": "2026-10-15",
@@ -520,7 +511,7 @@
       "status": "Done"
     },
     {
-      "date": "2026-12-26",
+      "date": "2026-12-28",
       "title": "Daily Newspaper reading | The IE",
       "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/131",
       "slots": [],
@@ -643,7 +634,7 @@
       "title": "Attend `19` classes of `Art and Culture by NR`",
       "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/174",
       "slots": [],
-      "status": "In Progress"
+      "status": "On Hold"
     },
     {
       "date": "2026-07-30",
@@ -723,7 +714,7 @@
       "status": "Done"
     },
     {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "title": "Plan the backlog for `December 2026`",
       "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/232",
       "slots": [],
@@ -744,11 +735,46 @@
       "status": "Todo"
     },
     {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "title": "PMF Book | Read & Revise `Chapter 3` | Painting",
       "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/261",
       "slots": [],
       "status": "In Progress"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Mapping Module",
+      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/271",
+      "slots": [],
+      "status": "In Progress"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Plan the backlog for `January 2027`",
+      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/272",
+      "slots": [],
+      "status": "In Progress"
+    },
+    {
+      "date": "2027-01-03",
+      "title": "Prelims Test Series 2027 | `Environment II`",
+      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/274",
+      "slots": [],
+      "status": "Todo"
+    },
+    {
+      "date": "2027-01-10",
+      "title": "Prelims Test Series 2027 | `Economy I`",
+      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/279",
+      "slots": [],
+      "status": "Todo"
+    },
+    {
+      "date": "2027-01-04",
+      "title": "Consolidate | `Theme-3 Govt Budgeting` from Mains Syllabus | Indian Economy",
+      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/280",
+      "slots": [],
+      "status": "Todo"
     }
   ]
 }
