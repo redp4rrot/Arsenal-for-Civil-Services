@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T08:38:19.762973+00:00",
+  "updated_at": "2026-12-27T15:42:37.855861+00:00",
   "tasks": [
     {
       "date": "2026-10-11",
@@ -83,7 +83,7 @@
       "slots": [
         "Morning"
       ],
-      "status": "In Progress"
+      "status": "Done"
     },
     {
       "date": "2026-10-11",
@@ -122,16 +122,16 @@
       "status": "On Hold"
     },
     {
-      "date": "2026-12-27",
+      "date": "2026-12-14",
       "title": "Consolidate | `President and Governor`",
       "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/250",
       "slots": [
         "Post lunch"
       ],
-      "status": "In Progress"
+      "status": "On Hold"
     },
     {
-      "date": "2026-12-25",
+      "date": "2026-12-27",
       "title": "PMF IAS Book | Read & Revise `Chapter 30` | Protected Area Network in India",
       "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/256",
       "slots": [
@@ -195,6 +195,15 @@
       "status": "Done"
     },
     {
+      "date": "2026-12-27",
+      "title": "Physics | Read `Electrostatics and Magnetostatics` and solve all the PYQs till 2025",
+      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/214",
+      "slots": [
+        "Late night"
+      ],
+      "status": "In Progress"
+    },
+    {
       "date": "2026-10-27",
       "title": "Attend `21` classes of `Social Issues/Society`",
       "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/193",
@@ -202,15 +211,6 @@
         "Post dinner"
       ],
       "status": "Done"
-    },
-    {
-      "date": "2026-12-27",
-      "title": "Physics | Read `Electrostatics and Magnetostatics` and solve all the PYQs till 2025",
-      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/214",
-      "slots": [
-        "Post dinner"
-      ],
-      "status": "In Progress"
     },
     {
       "date": "2026-10-15",
@@ -718,7 +718,7 @@
       "title": "Plan the backlog for `December 2026`",
       "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/232",
       "slots": [],
-      "status": "In Progress"
+      "status": "Done"
     },
     {
       "date": "2026-12-20",
@@ -735,7 +735,14 @@
       "status": "Todo"
     },
     {
-      "date": "2026-12-27",
+      "date": "2027-01-01",
+      "title": "PMF Book | Read & Revise `Chapters 1-2` | Definition of Art, Culture + Evolution of Indian Art & Culture",
+      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/260",
+      "slots": [],
+      "status": "In Progress"
+    },
+    {
+      "date": "2026-12-28",
       "title": "PMF Book | Read & Revise `Chapter 3` | Painting",
       "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/261",
       "slots": [],
@@ -763,6 +770,20 @@
       "status": "Todo"
     },
     {
+      "date": "2026-12-28",
+      "title": "PMF IAS Book | Read & Revise `Chapter 11-20` | Pollution, Land degradation, Global warming & CC",
+      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/275",
+      "slots": [],
+      "status": "Todo"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "PMF IAS Book | Read & Revise `Chapter 21-28` | International and National env laws, Green revolution, water conservation and Energy",
+      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/276",
+      "slots": [],
+      "status": "Todo"
+    },
+    {
       "date": "2027-01-10",
       "title": "Prelims Test Series 2027 | `Economy I`",
       "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/279",
@@ -773,6 +794,62 @@
       "date": "2027-01-04",
       "title": "Consolidate | `Theme-3 Govt Budgeting` from Mains Syllabus | Indian Economy",
       "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/280",
+      "slots": [],
+      "status": "Todo"
+    },
+    {
+      "date": "2027-01-17",
+      "title": "Prelims Test Series 2027 | `Geography I: Physical Geography`",
+      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/282",
+      "slots": [],
+      "status": "Todo"
+    },
+    {
+      "date": "2027-01-04",
+      "title": "Vivek Singh | Read & Revise `Chapter 1-4` | Macro, Money, Banking, Public Finance",
+      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/283",
+      "slots": [],
+      "status": "Todo"
+    },
+    {
+      "date": "2027-01-11",
+      "title": "PMF IAS Book | Read and revise `Chapters XXXX` | Physical Geography",
+      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/284",
+      "slots": [],
+      "status": "Todo"
+    },
+    {
+      "date": "2027-01-24",
+      "title": "Prelims Test Series 2027 | `Geography II: Indian and World Geography + Mapping`",
+      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/285",
+      "slots": [],
+      "status": "Todo"
+    },
+    {
+      "date": "2027-01-31",
+      "title": "Prelims Test Series 2027 | `Economy II`",
+      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/286",
+      "slots": [],
+      "status": "Todo"
+    },
+    {
+      "date": "2027-01-25",
+      "title": "Vivek Singh | Read & Revise `Chapter 10-11` | Agriculture Part-I & II",
+      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/287",
+      "slots": [],
+      "status": "Todo"
+    },
+    {
+      "date": "2027-01-25",
+      "title": "Vivek Singh | Read & Revise `Chapter 13-14` | International Organizations, Infra and investment models",
+      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/288",
+      "slots": [],
+      "status": "Todo"
+    },
+    {
+      "date": "2027-01-25",
+      "title": "Vivek Singh | Read & Revise `Chapter 6-8` | Indian Economy after 1947, Inclusive growth and issues",
+      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/289",
       "slots": [],
       "status": "Todo"
     }
