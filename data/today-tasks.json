@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T23:58:34.244256+00:00",
+  "updated_at": "2026-12-28T16:22:32.521057+00:00",
   "tasks": [
     {
       "date": "2026-10-11",
@@ -504,13 +504,6 @@
       "status": "Done"
     },
     {
-      "date": "2026-07-12",
-      "title": "Vision Monthly Current affairs magazine for Jan 2026",
-      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/129",
-      "slots": [],
-      "status": "Done"
-    },
-    {
       "date": "2026-12-28",
       "title": "Daily Newspaper reading | The IE",
       "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/131",
@@ -721,13 +714,6 @@
       "status": "Done"
     },
     {
-      "date": "2026-12-20",
-      "title": "Nuance Brief | June 2026",
-      "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/251",
-      "slots": [],
-      "status": "On Hold"
-    },
-    {
       "date": "2027-01-03",
       "title": "Prelims Test Series 2027 | `Art and Culture I`",
       "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/259",
@@ -774,7 +760,7 @@
       "title": "PMF IAS Book | Read & Revise `Chapter 11-20` | Pollution, Land degradation, Global warming & CC",
       "url": "https://github.com/redp4rrot/Arsenal-for-Civil-Services/issues/275",
       "slots": [],
-      "status": "Todo"
+      "status": "In Progress"
     },
     {
       "date": "2026-12-28",
